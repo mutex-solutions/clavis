@@ -14,14 +14,14 @@ profile, launch. Single static Go binary: no Node, no Python, no runtime.
 $ clavis
 
   Pick a profile:
-  > deepseek       DeepSeek (deepseek-chat)
+  > deepseek       DeepSeek (deepseek-flash)
     qwen           Custom (qwen3.7-max)
     work           Anthropic (claude-sonnet-5)
 
 $ clavis deepseek "fix the auth bug"
 
   clavis deepseek  → deepseek
-  model   deepseek-chat
+  model   deepseek-flash
   url     https://api.deepseek.com/anthropic
   config  default ~/.claude (your MCP servers, agents, memory)
   claude  fix the auth bug
@@ -255,8 +255,8 @@ flag-driven equivalent; nothing blocks on a prompt.
 ```bash
 # Create a profile: key from stdin/env/file so it never lands in `ps`/history.
 echo "$DEEPSEEK_KEY" | clavis add --json --key-stdin \
-  --provider deepseek --model deepseek-chat \
-  --reasoning-model deepseek-reasoner --alias ds --overwrite
+  --provider deepseek --model deepseek-flash \
+  --alias ds --overwrite
 # → {"ok":true,"profile":"ds","path":"/home/you/.clavis/profiles/ds"}
 
 clavis get ds --json      # read it back (resolved tiers, key_present, no secret)

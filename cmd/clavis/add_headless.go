@@ -381,7 +381,7 @@ Exit codes:
   4  name exists   5  key validation failed 6  save failed
 
 Examples:
-  clavis add --provider deepseek --model deepseek-chat --key-file ~/.dskey
+  clavis add --provider deepseek --model deepseek-flash --key-file ~/.dskey
   clavis add --provider custom --base-url https://api.x.com/anthropic \
     --model my-model --key sk-... --json`)
 	_ = fs
